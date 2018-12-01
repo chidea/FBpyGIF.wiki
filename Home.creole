@@ -1,0 +1,5 @@
+==List of contents
+
+# [[Applicable usages]] - target coverage of this library in general terms
+# [[How to install]]
+# [[Main command line commands]]
