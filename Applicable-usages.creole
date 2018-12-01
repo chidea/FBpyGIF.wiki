@@ -1,0 +1,24 @@
+== Summary
+This is pure Python3 library for [[https://en.m.wikipedia.org/wiki/Framebuffer|linux framebuffer]]. It enables quick and dirty development of any program that needs GUI without requiring the [[https://en.m.wikipedia.org/wiki/X_Window_System|X window system]].
+
+== This library is not mainly targeting the GIF playing situation
+When its GIF playing performance, this is very inefficient.
+GIF playing was only used as a complex task to proof that this library works.
+If you're considering to build a GIF playing kiosk in production quality, consider converting every GIF to video files with a codec which is supported by your SBC to be hardware decoded before directly using this library for it.
+
+When it's really used on a production level kiosk, it was mainly used for **covering screen with an image of last frame of video played before to make it seemless between playing of different video files**.
+
+
+== Details
+Although this library is specifying GIF in its name, its main purpose is better utilization of [[https://en.m.wikipedia.org/wiki/Framebuffer|linux framebuffer]] itself. Usually when a developer wants to develope an upgradable GUI systems like kiosks, they want to choose cheap SBC([[https://en.m.wikipedia.org/wiki/Single-board_computer]]|Single-board computer]]) as target system for cheaper end-user price and choose Python as language for quicker development and upgrade.
+
+But in most cases, cheap SBCs will be having limited performance and prevent you to make versatile system when its X window system running.
+Thus in CUI mode without X window system, they must write a piece of C program to tell framebuffer kernel driver what to write on screen.
+
+This process is not a real easy way and for best, you need to read framebuffer source code in linux kernel only to understand how framebuffer works.
+
+This is mostly doable for professional Python programmers who has experience of CPython itself, but not for new Python programmers who's only learned it recently.
+
+This library is giving you an way to directly use framebuffer driver without any piece of C program to be written. This is the main leverage of this software.
+
+Furthermore, even when you have an enoughly powerful SBC to use X window system, this library is still usable because X window system is just another program which is using framebuffer driver to update on user events in this point of view. This gives you an way to develope a program with GUI across both console and window mode.
