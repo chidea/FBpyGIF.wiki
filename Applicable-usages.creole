@@ -2,9 +2,9 @@
 This is pure Python3 library for [[https://en.m.wikipedia.org/wiki/Framebuffer|linux framebuffer]]. It enables quick and dirty development of any program that needs GUI without requiring the [[https://en.m.wikipedia.org/wiki/X_Window_System|X window system]].
 
 == This library is not mainly targeting the GIF playing situation
-When its GIF playing performance, this is very inefficient.
-GIF playing was only used as a complex task to proof that this library works.
-If you're considering to build a GIF playing kiosk in production quality, consider converting every GIF to video files with a codec which is supported by your SBC to be hardware decoded before directly using this library for it.
+Atalking about its GIF playing performance, this is **very inefficient**.
+GIF playing was used only as a complex task to proof that this library works.
+If you're considering to build a GIF playing kiosk in production quality, consider **converting every GIF to video files** with a codec which is supported by your SBC to be hardware decoded before directly using this library for it.
 
 When it's really used on a production level kiosk, it was mainly used for **covering screen with an image of last frame of video played before to make it seemless between playing of different video files**.
 
