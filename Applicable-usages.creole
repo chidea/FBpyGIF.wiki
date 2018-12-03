@@ -10,7 +10,7 @@ When it's really used on a production level kiosk, it was mainly used for **cove
 
 
 == Details
-Although this library is specifying GIF in its name, its main purpose is better utilization of [[https://en.m.wikipedia.org/wiki/Framebuffer|linux framebuffer]] itself. Usually when a developer wants to develope an upgradable GUI systems like kiosks, they want to choose cheap SBC([[https://en.m.wikipedia.org/wiki/Single-board_computer]]|Single-board computer]]) as target system for cheaper end-user price and choose Python as language for quicker development and upgrade.
+Although this library is specifying GIF in its name, its main purpose is better utilization of [[https://en.m.wikipedia.org/wiki/Framebuffer|linux framebuffer]] itself. Usually when a developer wants to develope an upgradable GUI systems like kiosks, they want to choose cheap SBC([[https://en.m.wikipedia.org/wiki/Single-board_computer|Single-board computer]]) as target system for cheaper end-user price and choose Python as language for quicker development and upgrade.
 
 But in most cases, cheap SBCs will be having limited performance and prevent you to make versatile system when its X window system running.
 Thus in CUI mode without X window system, they must write a piece of C program to tell framebuffer kernel driver what to write on screen.
