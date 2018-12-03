@@ -12,13 +12,11 @@ When it's really used on a production level kiosk, it was mainly used for **cove
 == Details
 Although this library is specifying GIF in its name, its main purpose is better utilization of [[https://en.m.wikipedia.org/wiki/Framebuffer|linux framebuffer]] itself. Usually when a developer wants to develope an upgradable GUI systems like kiosks, they want to choose cheap SBC([[https://en.m.wikipedia.org/wiki/Single-board_computer|Single-board computer]]) as target system for cheaper end-user price and choose Python as language for quicker development and upgrade.
 
-But in most cases, cheap SBCs will be having limited performance and prevent you to make versatile system when its X window system running.
-Thus in CUI mode without X window system, they must write a piece of C program to tell framebuffer kernel driver what to write on screen.
+But in most cases, cheap SBCs will be having limited performance thus prevent you to make versatile system when its X window system running.
 
-This process is not a real easy way and for best, you need to read framebuffer source code in linux kernel only to understand how framebuffer works.
+In despite of being in CUI mode without X window system, you must write a piece of C program to tell framebuffer kernel driver what to write on screen.
+This process is not a real easy way and for best result, you need to start readding framebuffer source code in linux kernel only to understand how framebuffer works which is too complex task for new commers in programming area who uses pure Python as their starting point.
 
-This is mostly doable for professional Python programmers who has experience of CPython itself, but not for new Python programmers who's only learned it recently.
+This library is giving you an way to directly use framebuffer driver without any piece of C program written. TGUI7 is the main leverage of this software.
 
-This library is giving you an way to directly use framebuffer driver without any piece of C program to be written. This is the main leverage of this software.
-
-Furthermore, even when you have an enoughly powerful SBC to use X window system, this library is still usable because X window system is just another program which is using framebuffer driver to update on user events in this point of view. This gives you an way to develope a program with GUI across both console and window mode.
+Furthermore, even when you have an enoughly powerful SBC to use X window system, this library is still usable because X window system is just another program which is using framebuffer driver to update on user events in this point of view. This gives you an way to develope a program providing GUI across both console and window mode.
