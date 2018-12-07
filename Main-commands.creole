@@ -1,0 +1,57 @@
+{{{
+usage: FBpyGIF [-h] [-ct] [-nc] [-nl] [-nr] [-gd GLOBAL_DELAY]
+               [-sd STATIC_DELAY] [-al ANIMATE_LOOP] [-ad ANIMATE_DELAY] [-pv]
+               [-fb FB] [-w WIN] [-bpp BPP] [-sf] [-vb] [-c [CLEAR]]
+               [paths [paths ...]]
+
+Plays GIF animation or draws images on to the frame buffer.
+
+positional arguments:
+  paths                 Paths to the directory to scan or to the file to read.
+                        Empty list makes it fall into color test mode.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -ct, --color-test     Beautiful color testing mode
+  -nc, --no-clear       Do not clear screen with black on startup and exit.
+  -nl, --no-loop        Make entire playlist not to loop forever.
+  -nr, --no-recurse     Set to don't recurse scan into directories.
+  -gd GLOBAL_DELAY, --global-delay GLOBAL_DELAY
+                        This time (seconds) applies to entire static/animated
+                        images to show for. Animated files will be infinitely
+                        looped while this delay. This value will be applied
+                        precedece than the '-sd' and '-ad', '-al'.
+  -sd STATIC_DELAY, --static-delay STATIC_DELAY
+                        This time (seconds) applies to only static images to
+                        show for.
+  -al ANIMATE_LOOP, --animate-loop ANIMATE_LOOP
+                        This time (times) applies to only animated images to
+                        show for. Animated files will be looped for this
+                        count. If it's not applied, GIF files will be played
+                        for only once of its loop. It precedes 'animate-
+                        delay'.
+  -ad ANIMATE_DELAY, --animate-delay ANIMATE_DELAY
+                        This time (seconds) applies to only animated images to
+                        show for. Animated files will be infinitely looped
+                        while this delay. If it's not applied, GIF files will
+                        be played for only once of its loop.
+  -pv, --preview        Freeze on first frame while loading next frames to
+                        preview before playing
+  -fb FB                Selects frame buffer driver. /dev/fb[-fb] will be
+                        used.
+  -w WIN, --win WIN     Virtual window setting. Form should be : x1,y1,x2,y2.
+                        x2 and y2 can be 'w' or 'h' to replaced with
+                        framebuffer width and height
+  -bpp BPP              Bit per pixels. Most framebuffer drivers uses 24 for 8
+                        bits on each BGR as default. It tries to update the
+                        value and fallback to available driver specified value
+                        in case of failure. If nothing's provided, it uses
+                        current framebuffer setting. See framebuffer_depth
+                        boot config for details on rpi.
+  -sf, --shuffle        Shuffle the playlist
+  -vb, --verbose        Show verbose information
+  -c [CLEAR], --clear [CLEAR]
+                        Clear the screen with black by default, or give an RGB
+                        code to fill with. ex)FF0000 : pure red, BBBBBB :
+                        light grey, FF00FF : fuchsia purple.
+}}}
