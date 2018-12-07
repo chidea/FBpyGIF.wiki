@@ -1,0 +1,14 @@
+Directly callable via {{{python3 -m FBpyGIF.util}}} instead of calling {{{python3 util.py}} inside source directory.
+{{{
+usage: util.py [-h] {size_cat} ...
+
+Utilities for GIF animation display
+
+positional arguments:
+  {size_cat}  Utility tools
+    size_cat  Categorize files based on its sizes and move into 3 folders :
+              horizontal, vertical, square
+
+optional arguments:
+  -h, --help  show this help message and exit
+}}}
