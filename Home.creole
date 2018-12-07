@@ -1,7 +1,7 @@
 ==List of contents
 
 # [[Applicable usages]] - target coverage of this library in general terms
-[[https://github.com/chidea/FBpyGIF#how-to-install|How to install]]
+[[https://github.com/chidea/FBpyGIF#how-to-install]]
 # [[Main commands]]
 # [[Utility commands]]
 # [[IOCtl and mmap with pure Python3]]
