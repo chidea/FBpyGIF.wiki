@@ -1,4 +1,4 @@
-Directly callable via {{{python3 -m FBpyGIF.util}}} instead of calling {{{python3 util.py}} inside source directory.
+Directly callable via {{{python3 -m FBpyGIF.util}}} instead of calling {{{python3 util.py}}} inside source directory.
 {{{
 usage: util.py [-h] {size_cat} ...
 
